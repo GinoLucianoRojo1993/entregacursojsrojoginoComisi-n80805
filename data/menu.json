@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "nombre": "Muzzarella clásica",
+    "descripcion": "Masa a la piedra, salsa de tomate, muzzarella y aceitunas verdes.",
+    "categoria": "clasica",
+    "precio": 4500,
+    "picante": false,
+    "recomendado": true
+  },
+  {
+    "id": 2,
+    "nombre": "Napolitana",
+    "descripcion": "Muzzarella, rodajas de tomate, ajo, orégano y aceitunas negras.",
+    "categoria": "clasica",
+    "precio": 4900,
+    "picante": false,
+    "recomendado": false
+  },
+  {
+    "id": 3,
+    "nombre": "Fugazzeta rellena",
+    "descripcion": "Doble muzzarella, cebolla salteada y toque de parmesano.",
+    "categoria": "especial",
+    "precio": 6200,
+    "picante": false,
+    "recomendado": true
+  },
+  {
+    "id": 4,
+    "nombre": "Calabresa",
+    "descripcion": "Longaniza calabresa, muzzarella y ají molido.",
+    "categoria": "especial",
+    "precio": 6400,
+    "picante": true,
+    "recomendado": false
+  },
+  {
+    "id": 5,
+    "nombre": "Cuatro quesos",
+    "descripcion": "Muzzarella, provolone, roquefort y parmesano.",
+    "categoria": "especial",
+    "precio": 6700,
+    "picante": false,
+    "recomendado": true
+  },
+  {
+    "id": 6,
+    "nombre": "Vegana mediterránea",
+    "descripcion": "Masa integral, salsa de tomate, mix de vegetales al horno y aceitunas.",
+    "categoria": "vegana",
+    "precio": 6100,
+    "picante": false,
+    "recomendado": false
+  },
+  {
+    "id": 7,
+    "nombre": "Vegana de champiñones",
+    "descripcion": "Base de salsa de tomate, champiñones salteados y cebolla morada.",
+    "categoria": "vegana",
+    "precio": 6300,
+    "picante": false,
+    "recomendado": true
+  },
+  {
+    "id": 8,
+    "nombre": "Provolone y rúcula",
+    "descripcion": "Provolone gratinado, rúcula fresca y tomates secos.",
+    "categoria": "especial",
+    "precio": 6900,
+    "picante": false,
+    "recomendado": false
+  }
+]

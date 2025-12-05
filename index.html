@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Proyecto Final - Simulador de pedidos Pizzería</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Pizzería "La Buena Masa"</h1>
+    <p class="subtitle">Simulador de pedidos online</p>
+  </header>
+
+  <main class="layout">
+    <section class="panel" id="filtros-panel">
+      <h2>Buscar en el menú</h2>
+      <div class="campo">
+        <label for="busqueda">Nombre</label>
+        <input type="text" id="busqueda" placeholder="Ej: muzzarella">
+      </div>
+      <div class="campo">
+        <label for="categoria">Categoría</label>
+        <select id="categoria">
+          <option value="todas">Todas</option>
+          <option value="clasica">Clásicas</option>
+          <option value="especial">Especiales</option>
+          <option value="vegana">Veganas</option>
+        </select>
+      </div>
+      <div class="campo">
+        <label for="orden">Ordenar por</label>
+        <select id="orden">
+          <option value="recomendados">Recomendados</option>
+          <option value="precio-asc">Precio menor a mayor</option>
+          <option value="precio-desc">Precio mayor a menor</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="panel" id="menu-panel">
+      <h2>Menú</h2>
+      <div id="estado-menu" class="estado">Cargando menú...</div>
+      <div id="lista-productos" class="grid-productos"></div>
+    </section>
+
+    <section class="panel" id="carrito-panel">
+      <h2>Tu pedido</h2>
+      <div id="carrito-vacio" class="estado">
+        Todavía no agregaste nada al pedido.
+      </div>
+      <ul id="lista-carrito"></ul>
+
+      <div class="resumen">
+        <div class="resumen-linea">
+          <span>Subtotal</span>
+          <strong id="subtotal">$0</strong>
+        </div>
+        <div class="resumen-linea">
+          <span>Envío</span>
+          <strong id="envio">$0</strong>
+        </div>
+        <div class="resumen-linea">
+          <span>Descuento</span>
+          <strong id="descuento">$0</strong>
+        </div>
+        <div class="resumen-total">
+          <span>Total</span>
+          <strong id="total">$0</strong>
+        </div>
+      </div>
+
+      <form id="form-datos" class="formulario">
+        <h3>Datos de entrega</h3>
+        <div class="campo">
+          <label for="nombre">Nombre y apellido</label>
+          <input type="text" id="nombre" value="Juan Pérez">
+        </div>
+        <div class="campo">
+          <label for="direccion">Dirección</label>
+          <input type="text" id="direccion" value="Calle Falsa 123">
+        </div>
+        <div class="campo">
+          <label for="metodo-pago">Método de pago</label>
+          <select id="metodo-pago">
+            <option value="efectivo">Efectivo</option>
+            <option value="tarjeta">Tarjeta de crédito</option>
+            <option value="debito">Tarjeta de débito</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="codigo-descuento">Código de descuento</label>
+          <input type="text" id="codigo-descuento" value="PIZZA10">
+        </div>
+
+        <button type="submit" id="btn-confirmar" class="btn-principal">
+          Confirmar pedido
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>Proyecto Final JavaScript - Simulador de pedidos</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="js/dataService.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
